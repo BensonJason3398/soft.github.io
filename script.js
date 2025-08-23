@@ -1,0 +1,1 @@
+// Instant redirect - no scripts needed
